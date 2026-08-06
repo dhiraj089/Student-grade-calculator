@@ -21,7 +21,7 @@ A simple Python program that calculates a student's grade based on the marks ent
 | 90 and above | A |
 | 80 - 89 | B |
 | 70 - 79 | C |
-| Below 70 | D |
+| Below 70 | D | 
 
 ## 💻 Sample Output
 
